@@ -1,3 +1,5 @@
+![make.fun](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg) ![rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/taufanriztiananwari/minimum-vertex-cover/rank.svg) ![reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/taufanriztiananwari/minimum-vertex-cover/reward.svg)
+
 # Minimum Vertex Cover — Fast Exact Graph Kernel
 
 Exact minimum vertex cover solver for batches of undirected graphs
