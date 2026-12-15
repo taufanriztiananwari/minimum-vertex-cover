@@ -70,6 +70,7 @@ def bipartite_matching(adj, mask):
 def solve_component(adj, mask0):
     """Exact minimum vertex cover size of one non-bipartite component."""
     memo = {}
+    bit = BIT  # local binding: rec() is the hot path
 
     def rec(mask):
         add = 0
@@ -121,8 +122,8 @@ def solve_component(adj, mask0):
                 best_deg = d
                 best_v = v
                 best_nb = nb
-        take = 1 + rec(mask & ~BIT[best_v])
-        reject = best_deg + rec(mask & ~(BIT[best_v] | best_nb))
+        take = 1 + rec(mask & ~bit[best_v])
+        reject = best_deg + rec(mask & ~(bit[best_v] | best_nb))
         ans = take if take < reject else reject
         memo[mask] = ans
         return add + ans
